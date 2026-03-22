@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* simple app-wide styles */
+/*body { @apply bg-white text-slate-800; }*/
+.app-shell { @apply min-h-screen flex; }
